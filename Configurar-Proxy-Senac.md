@@ -21,3 +21,7 @@ Após realizar as alterações no projeto inicie os procedimentos abaixo para o 
 Update
 
 1. git pull                // para receber arquivos do repositorio.
+
+
+
+

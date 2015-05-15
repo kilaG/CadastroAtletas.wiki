@@ -1,0 +1,1 @@
+http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/guidances/examples/uc_model_inception_phase_31D1C889.html
